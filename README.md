@@ -13,8 +13,14 @@ I am an Honors Electrical Engineering student at Florida Tech (FIT). My work foc
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=arduino,matlab,cpp,kicad,linux,n8n,aws,docker,github,linkedin&perline=10" />
+    <img src="https://skillicons.dev/icons?i=arduino,matlab,cpp,discord,docker,java,ps,svg,github,linkedin&perline=10" />
   </a>
+</p>
+
+<p align="left">
+  <img src="https://api.statusbadges.me/badge/status/YOUR_DISCORD_ID?simple=true" alt="Discord status" />
+  <img src="https://api.statusbadges.me/badge/playing/YOUR_DISCORD_ID" alt="Playing" />
+  <img src="https://api.statusbadges.me/badge/vscode/YOUR_DISCORD_ID" alt="Coding" />
 </p>
 
 ---
