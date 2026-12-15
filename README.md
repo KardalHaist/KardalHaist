@@ -3,26 +3,7 @@
 </p>
 
 
-I am an Honors Electrical Engineering student at Florida Tech (FIT). My work focuses on the synthesis of hardware with a specific emphasis on Avionics, sUAS's, and Telemetry/RF. 
-
-### Project Portfolio & Research
-* **UAVs & Avionics:**  I am an Honors Electrical Engineering student and active member of my university's drone engineering team, contributing to the avionics and propulsion subteam. My interests include flight electronics, embedded systems, UAV design, and the development of reliable aerospace technologies. My latest projects are seen belowwwwww. 
-* **FPV & Remote Piloting:** I am an avid FPV pilot and currently have a FAA Part 107 Remote Pilot Certificate. Outside of organized projects, I enjoy building, flying, and experimenting with FPV platforms while expanding my knowledge of flight-control systems, telemetry, PID loops and drone operations. I use Liftoff for Sim practice.
-* **MEP Work:** I also have completed Cert Prep: Revit for Electrical Design Professional and completed a Revit electrical model of a Residential Building. I am working on the infamous Snowdon Towers, using tutorials from Electric Rob and Beti Built as references. 
-### Technical Stack
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=arduino,matlab,cpp,discord,docker,java,ps,svg,github,linkedin&perline=10" />
-  </a>
-</p>
-
-<p align="left">
-  <img src="https://api.statusbadges.me/badge/status/YOUR_DISCORD_ID?simple=true" alt="Discord status" />
-  <img src="https://api.statusbadges.me/badge/playing/YOUR_DISCORD_ID" alt="Playing" />
-  <img src="https://api.statusbadges.me/badge/vscode/YOUR_DISCORD_ID" alt="Coding" />
-</p>
-
+I will be one of the best Electrical Engineers.
 ---
 
 ### Snake :)
