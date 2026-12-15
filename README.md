@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=250&section=header&text=Kardal%20Haist&fontSize=80&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Electrical%20Engineering%20%7C%20Florida%20Institute%20of%20Technology&descSize=20&descAlignY=60" width="100%" />
 </p>
 
-**I will be one of the best EE's**
+**I want to be one of the best EE's 
 
 ---
 
